@@ -3,7 +3,7 @@ name:
   first: Benjamin
   middle:
   last: Looi
-about: "Hi, my name is Benjamin Looi. I'm currently still a student persuing my software engineering degree at UNITEN. During my free time, I love making small projects and explore new technologies. You can checkout some of my projects at https://benjaminlooi.netlify.app/projects. I am not a robot. Please hire me."
+about: "Hi, I'm Benjamin Looi. I'm currently a React Software Developer for Platinum Code. During my free time, I love making small projects and explore new technologies. You can checkout some of my projects at https://benjaminlooi.dev/projects. I am not a robot. Please hire me."
 position: Fullstack Developer, Human
 
 birth:
@@ -11,10 +11,14 @@ birth:
   location: Kuala Lumpur
 
 experience:
+- company: Platinum Code
+  position: Software Developer
+  timeperiod: August 2020 - Present
+  description: Mostly Front-end development of web apps utilizing technology like React, Docker & Laravel
 - company: Plentisoft
   position: Intern Software Developer
   timeperiod: Febuary 2019 - May 2019
-  description: Building web applications and fixing bugs.
+  description: Building web applications (Wordpress & Angular) and fixing bugs.
 - company: Earth
   position: Various irrelevant part time jobs
   timeperiod: 2014 - Present
@@ -26,7 +30,7 @@ education:
   description:  Among the subjects to be undertaken under this diploma are Introduction to Programming, Malaysian Studies, Web Programming, Computer Organization, Multimedia Technologies, Software Engineering, etc.
   website: https://www.uniten.edu.my/
 
-- degree: Bachelor of Computer Science (Software Engineering) (Hons.)
+- degree: "Bachelor of Computer Science (Software Engineering) (Hons.) (CGPA: 4.00)*"
   timeperiod: Febuary 2020 - Present
   description: Major in Software Engineering
 
@@ -37,18 +41,22 @@ skills:
 - name: CSS3
   level: 80
 - name: JavaScript
-  level: 90
+  level: 100
+- name: React
+  level: 100
 - name: VueJS
-  level: 90
+  level: 80
 - name: Git
-  level: 60
+  level: 70
 - name: Firebase
-  level: 80
+  level: 70
 - name: Node.js
-  level: 80
+  level: 70
 - name: Angular 2
   level: 40
 - name: PHP
+  level: 40
+- name: Laravel
   level: 40
 - name: MySQL
   level: 40
@@ -76,10 +84,10 @@ contributions:
   url: https://github.com/salomonelli/best-resume-ever
 
 contact:
-  email: benjaminlooi97@gmail.com
+  email: benjaminlooidt@gmail.com
   phone: 012 406 5711
   city: Kuala Lumpur
-  website: benjaminlooi.netlify.app
+  website: benjaminlooi.dev
   github: BenjaminLooi
 # en, de, fr, pt, ca, cn, it, es, th, pt-br, ru, sv, id, hu, pl, ja, ka, nl, he, zh-tw, lt, ko, el, nb-no
 lang: en
