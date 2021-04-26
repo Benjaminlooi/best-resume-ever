@@ -3,7 +3,9 @@ name:
   first: Benjamin
   middle:
   last: Looi
-about: "Hi, I'm Benjamin Looi. I'm currently a React Software Developer for Platinum Code. During my free time, I love making small projects and explore new technologies. You can checkout some of my projects at https://benjaminlooi.dev/projects. I am not a robot. Please hire me."
+about: "I'm a web developer and mostly does modern front-end stuffs with technologies including buy not limited to ReactJs, VueJs, nodeJs, and is familiar with various notable JS packages. During my free time, I love making small projects and explore new technologies.
+You can check out some of my projects at my website: https://benjaminloo.dev/projects.
+I am not a robot. Please hire me."
 position: Fullstack Developer, Human
 
 birth:
@@ -14,11 +16,11 @@ experience:
 - company: Platinum Code
   position: Software Developer
   timeperiod: August 2020 - Present
-  description: Mostly Front-end development of web apps utilizing technology like React, Docker & Laravel
+  description: I mainly focus on FrontEnd development in Platinum Code. I uses ReactJS and build applications for our clients. I have also worked with Laravel for REST api and socket connections. Notable projects are Lumi Car Care.
 - company: Plentisoft
   position: Intern Software Developer
   timeperiod: Febuary 2019 - May 2019
-  description: Building web applications (Wordpress & Angular) and fixing bugs.
+  description: Building web applications including creating new pages in an existing WordPress website, fixing bugs, maintaining current web apps and development and documentation of 50 news media websites using Angular and NodeJS. Notable projects are NyHeadline and SEOpressor SEO Quiz.
 - company: Earth
   position: Various irrelevant part time jobs
   timeperiod: 2014 - Present
