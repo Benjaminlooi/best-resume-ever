@@ -1,4 +1,6 @@
 /* #*/ export const PERSON = `
+# Any fields left unchanged, please delete so your resume is fully yours!
+
 name:
   first: Benjamin
   middle:
@@ -11,6 +13,8 @@ position: Fullstack Developer, Human
 birth:
   year: 1997
   location: Kuala Lumpur
+
+# you may add more experiences by duplicating the template
 
 experience:
 - company: Platinum Code
@@ -36,7 +40,7 @@ education:
   timeperiod: Febuary 2020 - Present
   description: Major in Software Engineering
 
-# skill level goes 0 to 100
+# skill level goes from 0 to 100
 skills:
 - name: HTML5
   level: 90
@@ -71,6 +75,7 @@ projects:
   description: 👔 💼 Build fast 🚀 and easy multiple beautiful resumes and create your best CV ever! Made with Vue and LESS.
   url: https://github.com/salomonelli/best-resume-ever
 
+# optional, not all resume templates have hobbies included
 hobbies:
 - name: Video Games
   iconClass: fa fa-gamepad
