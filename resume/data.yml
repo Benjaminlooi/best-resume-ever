@@ -5,68 +5,70 @@ name:
   first: Benjamin
   middle:
   last: Looi
-about: "I'm a web developer and mostly does modern front-end stuffs with technologies including buy not limited to ReactJs, VueJs, nodeJs, and is familiar with various notable JS packages. During my free time, I love making small projects and explore new technologies.
-You can check out some of my projects at my website: https://benjaminloo.dev/projects.
+about: "A self-taught web developer and an open-source enthusiast, Benjamin is passionate about all things JavaScript and builds lovely websites with Vue.js and Nuxt.js.
+Based in Kuala Lumpur, he started his career as a Web Developer, but once he discovered his passion to JavaScript, he decided to focus on the frontend and never looked back. He works on modern frontend development with technologies including but not limited to ReactJs, VueJs, Angular, NodeJs, and is familiar with the JS packages and ecosystem.
+You can check out some of my projects at my website: https://benjaminloo.dev/projects
 I am not a robot. Please hire me."
 position: Fullstack Developer, Human
 
-birth:
-  year: 1997
-  location: Kuala Lumpur
+# birth:
+#   year: 1997
+#   location: Kuala Lumpur
 
 # you may add more experiences by duplicating the template
-
 experience:
+- company: OpensoftHR
+  position: Software Developer
+  timeperiod: Jun 2021 - Present
+  description: Tasked to rewrite the current HRMS frontend into a new application with Angular. Rewrite pages, forms and admin dashboard related contents that interacts with the current system through APIs
 - company: Platinum Code
   position: Software Developer
-  timeperiod: August 2020 - Present
-  description: I mainly focus on FrontEnd development in Platinum Code. I uses ReactJS and build applications for our clients. I have also worked with Laravel for REST api and socket connections. Notable projects are Lumi Car Care.
+  timeperiod: August 2020 - Jun 2021
+  description: I mainly focus on FrontEnd development in Platinum Code. I uses ReactJS and build applications for our clients. I have also worked with Laravel for REST api and socket connections.
 - company: Plentisoft
   position: Intern Software Developer
   timeperiod: Febuary 2019 - May 2019
-  description: Building web applications including creating new pages in an existing WordPress website, fixing bugs, maintaining current web apps and development and documentation of 50 news media websites using Angular and NodeJS. Notable projects are NyHeadline and SEOpressor SEO Quiz.
-- company: Earth
-  position: Various irrelevant part time jobs
-  timeperiod: 2014 - Present
-  description: Part time jobs including but not limited to buffet waiter & picking fruits
+  description: Building web applications including creating new pages in an existing WordPress website, fixing bugs, maintaining current web apps and development and documentation of 50 news media websites using Angular and NodeJS.
+# - company: Earth
+#   position: Various irrelevant part time jobs
+#   timeperiod: 2014 - Present
+#   description: Part time jobs including but not limited to buffet waiter & picking fruits
 
 education:
 - degree: "Diploma in Computer Science (CGPA: 3.94/4.0)"
-  timeperiod: May 2017 - September 2019
+  timeperiod: May 2017 - Sept 2019
   description:  Among the subjects to be undertaken under this diploma are Introduction to Programming, Malaysian Studies, Web Programming, Computer Organization, Multimedia Technologies, Software Engineering, etc.
   website: https://www.uniten.edu.my/
 
 - degree: "Bachelor of Computer Science (Software Engineering) (Hons.) (CGPA: 4.00)*"
-  timeperiod: Febuary 2020 - Present
+  timeperiod: Feb 2020 - TBD
   description: Major in Software Engineering
 
 # skill level goes from 0 to 100
 skills:
 - name: HTML5
-  level: 90
-- name: CSS3
   level: 80
+- name: CSS3 & SCSS
+  level: 70
 - name: JavaScript
-  level: 100
-- name: React
-  level: 100
-- name: VueJS
   level: 80
+- name: VueJS / NuxtJS & Ecosystem
+  level: 80
+- name: Angular 2
+  level: 70
+- name: ReactJS
+  level: 60
 - name: Git
   level: 70
 - name: Firebase
-  level: 70
+  level: 60
 - name: Node.js
-  level: 70
-- name: Angular 2
+  level: 60
+- name: MySQL/MsSql
   level: 40
-- name: PHP
-  level: 40
-- name: Laravel
-  level: 40
-- name: MySQL
-  level: 40
-knowledge: Able to speak English(9/10), Mandarin(7/10), Bahasa Malaysia(6/10).
+- name: PHP / Laravel & Ecosystem
+  level: 30
+knowledge: Able to speak English Fluently (9/10), Mandarin (7/10) and Bahasa Malaysia (6/10).
 
 projects:
 - name: best-resume-ever
@@ -93,7 +95,7 @@ contributions:
 contact:
   email: benjaminlooidt@gmail.com
   phone: 012 406 5711
-  city: Kuala Lumpur
+  city: Kuala Lumpur, Malaysia
   website: benjaminlooi.dev
   github: BenjaminLooi
 # en, de, fr, pt, ca, cn, it, es, th, pt-br, ru, sv, id, hu, pl, ja, ka, nl, he, zh-tw, lt, ko, el, nb-no
