@@ -49,5 +49,5 @@ export const terms = {
     tr,
     ko,
     el,
-    'nb-no': nbno
+    'nb-no': nbno,
 };

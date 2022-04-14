@@ -6,6 +6,6 @@ const lang = {
     skills: 'Keterampilan',
     projects: 'Proyek',
     contributions: 'Kontribusi',
-    about: 'Tentang Saya'
+    about: 'Tentang Saya',
 };
 export default lang;

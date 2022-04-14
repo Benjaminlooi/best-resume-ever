@@ -9,6 +9,6 @@ const lang = {
     contributions: 'Contribuições',
     about: 'Sobre',
     born: 'Nascido em',
-    bornIn: 'em'
+    bornIn: 'em',
 };
 export default lang;

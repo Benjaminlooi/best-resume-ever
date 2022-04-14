@@ -8,6 +8,6 @@ const lang = {
     skills: 'Competenze',
     contributions: 'Contributi',
     projects: 'Progetti',
-    about: 'Su di me'
+    about: 'Su di me',
 };
 export default lang;

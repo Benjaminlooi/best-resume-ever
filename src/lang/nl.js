@@ -6,6 +6,6 @@ const lang = {
     skills: 'Skills',
     projects: 'Projecten',
     contributions: 'Bijdragen',
-    about: 'Over mij'
+    about: 'Over mij',
 };
 export default lang;

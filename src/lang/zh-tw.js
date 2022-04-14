@@ -5,6 +5,6 @@ const lang = {
     skills: '技能專長',
     projects: '專案',
     contributions: '貢獻',
-    about: '自我介紹'
+    about: '自我介紹',
 };
 export default lang;

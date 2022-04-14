@@ -10,12 +10,12 @@ export default new Router({
         {
             path: '/',
             name: 'home',
-            component: Home
+            component: Home,
         },
         {
             path: '/resume/:resumeid',
             name: 'resume',
-            component: Resume
-        }
-    ]
+            component: Resume,
+        },
+    ],
 });

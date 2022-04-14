@@ -8,7 +8,7 @@ const lang = {
     skills: 'Навыки',
     projects: 'проектов',
     contributions: 'взносы',
-    about: 'Обо мне'
+    about: 'Обо мне',
 };
 
 export default lang;

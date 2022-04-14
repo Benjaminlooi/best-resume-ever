@@ -6,6 +6,6 @@ const lang = {
     skills: 'Készségek',
     projects: 'Projektek',
     contributions: 'Hozzájárulások',
-    about: 'Rólam'
+    about: 'Rólam',
 };
 export default lang;
