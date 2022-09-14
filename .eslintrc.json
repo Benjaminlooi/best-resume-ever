@@ -64,8 +64,8 @@
     "id-match": "error",
     "implicit-arrow-linebreak": "off",
     "indent": [
-      "error",
-      4,
+      "warn",
+      2,
       {
         "MemberExpression": "off",
         "SwitchCase": 1
