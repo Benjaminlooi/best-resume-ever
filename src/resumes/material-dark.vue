@@ -38,7 +38,7 @@
             <i class="material-icons">phone</i>
           </div>
           <div class="text">
-            {{ person.contact.phone }}
+            {{ person.contact.phone }} <p class="text-info"> no unsolicited calls, please Whatsapp </p>
           </div>
         </div>
       </a>
@@ -434,6 +434,11 @@ h4 {
         display: block;
         font-size: 15px;
         font-weight: 300;
+      }
+      .text-info {
+        font-size: 11px;
+        line-height: 11px;
+        margin-bottom: 0;
       }
     }
     span {
