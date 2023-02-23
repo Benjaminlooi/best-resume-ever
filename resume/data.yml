@@ -17,6 +17,11 @@ position: Fullstack Developer, Human
 
 # you may add more experiences by duplicating the template
 experience:
+- company: TalentCloudAI
+  position: Software Developer
+  timeperiod: Jul 2021 - Present
+  location: Remote
+  description: Maintain and write new features for our HRMS solution. Works on NuxtJS Front-end projects and occasionally helps out on back-end Laravel and NodeJS projects.
 - company: OpensoftHR
   position: Software Developer
   timeperiod: Jun 2021 - Jul 2022
@@ -27,10 +32,10 @@ experience:
   timeperiod: August 2020 - Jun 2021
   location: Kuala Lumpur, My
   description: I mainly focus on FrontEnd development in Platinum Code. I uses ReactJS and build applications for our clients. I have also worked with Laravel for REST api and socket connections.
-- company: Plentisoft
-  position: Intern Software Developer
-  timeperiod: Febuary 2019 - May 2019
-  description: Building web applications including creating new pages in an existing WordPress website, fixing bugs, maintaining current web apps and development and documentation of 50 news media websites using Angular and NodeJS.
+# - company: Plentisoft
+#   position: Intern Software Developer
+#   timeperiod: Febuary 2019 - May 2019
+#   description: Building web applications including creating new pages in an existing WordPress website, fixing bugs, maintaining current web apps and development and documentation of 50 news media websites using Angular and NodeJS.
 # - company: Earth
 #   position: Various irrelevant part time jobs
 #   timeperiod: 2014 - Present
