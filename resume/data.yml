@@ -19,11 +19,13 @@ position: Fullstack Developer, Human
 experience:
 - company: OpensoftHR
   position: Software Developer
-  timeperiod: Jun 2021 - Present
+  timeperiod: Jun 2021 - Jul 2022
+  location: Kuala Lumpur, My
   description: Tasked to rewrite the current HRMS frontend into a new application with Angular. Rewrite pages, forms and admin dashboard related contents that interacts with the current system through APIs
 - company: Platinum Code
   position: Software Developer
   timeperiod: August 2020 - Jun 2021
+  location: Kuala Lumpur, My
   description: I mainly focus on FrontEnd development in Platinum Code. I uses ReactJS and build applications for our clients. I have also worked with Laravel for REST api and socket connections.
 - company: Plentisoft
   position: Intern Software Developer
@@ -35,12 +37,12 @@ experience:
 #   description: Part time jobs including but not limited to buffet waiter & picking fruits
 
 education:
-- degree: "Diploma in Computer Science (CGPA: 3.94/4.0)"
+- degree: "Diploma in Computer Science (CGPA: 3.94/4.0) @ UNITEN"
   timeperiod: May 2017 - Sept 2019
   description:  Among the subjects to be undertaken under this diploma are Introduction to Programming, Malaysian Studies, Web Programming, Computer Organization, Multimedia Technologies, Software Engineering, etc.
   website: https://www.uniten.edu.my/
 
-- degree: "Bachelor of Computer Science (Software Engineering) (Hons.) (CGPA: 4.00)*"
+- degree: "Bachelor of Computer Science (Software Engineering) (Hons.) (CGPA: 4.00)* @ UNITEN"
   timeperiod: Feb 2020 - TBD
   description: Major in Software Engineering
 
