@@ -29,6 +29,7 @@
             <li>{{ person.contact.street }}</li>
             <li>{{ person.contact.city }}</li>
           </ul>
+          <p class="text-info">Currently only looking out for remote work opportunities</p>
         </div>
       </div>
 
@@ -38,7 +39,8 @@
             <i class="material-icons">phone</i>
           </div>
           <div class="text">
-            {{ person.contact.phone }} <p class="text-info"> no unsolicited calls, please Whatsapp </p>
+            {{ person.contact.phone }}
+            <p class="text-info">no unsolicited calls, please Whatsapp</p>
           </div>
         </div>
       </a>
